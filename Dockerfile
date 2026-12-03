@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-jdk-jammy as builder
+FROM eclipse-temurin:21-jdk-jammy@sha256:d8f38a1b0dd10ea48bfdd161614157d29ef6154ca86371446dcd54cadcda8faf as builder
 
 WORKDIR /app
 
@@ -11,7 +11,7 @@ COPY build.gradle settings.gradle ./
 COPY src src/
 
 RUN ./gradlew bootJar --no-daemon
-FROM eclipse-temurin:21-jre-jammy
+FROM eclipse-temurin:21-jre-jammy@sha256:a1f290685211bdddc1bae17d9de360807e6e2c21db84111d9420416786905e9c
 
 WORKDIR /app
 
