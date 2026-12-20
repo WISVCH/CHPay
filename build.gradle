@@ -68,7 +68,7 @@ dependencies {
 	implementation 'org.thymeleaf.extras:thymeleaf-extras-springsecurity6'
 	implementation 'io.github.wimdeblauwe:vite-spring-boot-thymeleaf:2.0.1'
 
-	implementation 'com.google.zxing:core:3.5.4'
+	implementation 'com.google.zxing:core:3.6.0'
 	implementation 'com.google.zxing:javase:3.6.0'
 }
 
